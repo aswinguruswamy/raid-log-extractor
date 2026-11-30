@@ -7,7 +7,7 @@
 #   The Streamlit Cloud demo runs on Python 3.12.
 # The upper limits stop a new, untested major release from breaking the live demo.
 anthropic>=2.12.0,<3
-pydantic>=2.13,<3
+pydantic>=2.14.4,<3
 python-docx>=1.2,<2
 python-dotenv>=1.2,<2
 streamlit>=1.50,<1.67
